@@ -7,8 +7,11 @@ Maintainer: AD
 Architectures: iphoneos-arm64 iphoneos-arm64e iphoneos-all
 Components: main
 Description: iOS-AD Repo — 提供越狱插件、自制工具及精选第三方插件, 重新維護日期: 2026-2-8!
-Date: Thu, 24 Dec 2026 09:46:33 UTC
+Date: Fri, 25 Dec 2026 09:49:05 UTC
 MD5Sum:
+ aa3c2a8a2a334715e7caf54463a70832 30935 Packages
+ 92c282637626e2764e580bfae0c8c56c 13455 Packages.gz
+ 312018a74e03e03e088d5b3d6f072dc2 12071 Packages.bz2
  aa3c2a8a2a334715e7caf54463a70832 30935 Packages
  37080fee3e35f0cfd67a499b6dfab67d 13455 Packages.gz
  312018a74e03e03e088d5b3d6f072dc2 12071 Packages.bz2
